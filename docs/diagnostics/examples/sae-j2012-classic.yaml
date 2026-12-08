@@ -1,0 +1,35 @@
+# Classic OBD-II / SAE-J1979 Mode 03 (confirmed DTCs).
+# Details are optional: producers may omit Details or emit an empty sae-j2012:v1 object.
+Vehicle.Diagnostics.ActiveTroubleCodes:
+  - ID: "7E8:P0420"
+    ECU: "7E8"
+    CodeSystem: "SAE-J2012"
+    HasCode: true
+    Code: "P0420"
+    HasDetails: false
+    DetailsSchema: ""
+    HasDetailsSchemaDigest: false
+    DetailsSchemaDigest: ""
+    Details: ""
+    HasStatus: true
+    Status: "ACTIVE"
+    HasOccurrenceCount: false
+    OccurrenceCount: 0
+    HasLastObserved: true
+    LastObserved: "2026-11-19T11:45:00Z"
+  - ID: "7E8:P0301"
+    ECU: "7E8"
+    CodeSystem: "SAE-J2012"
+    HasCode: true
+    Code: "P0301"
+    HasDetails: true
+    DetailsSchema: "urn:covesa:vss:diagnostics:sae-j2012:v1"
+    HasDetailsSchemaDigest: true
+    DetailsSchemaDigest: "sha256:48bac5a2dffc0900adf92f81bca15241869ab0294cfe869f59996b98ff14066a"
+    Details: '{}'
+    HasStatus: true
+    Status: "ACTIVE"
+    HasOccurrenceCount: false
+    OccurrenceCount: 0
+    HasLastObserved: true
+    LastObserved: "2026-11-19T11:45:00Z"

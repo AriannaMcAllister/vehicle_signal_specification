@@ -85,7 +85,8 @@ TroubleCode.Status:
     'ACTIVE': 1
     'PENDING': 2
     'INACTIVE': 3
-  description: Normalized state ACTIVE, PENDING, INACTIVE, or UNKNOWN; empty when HasStatus is false.
+  description: Normalized state ACTIVE, PENDING, INACTIVE, or UNKNOWN.
+              Only significant when HasStatus is true; value is undefined when HasStatus is false.
               UNKNOWN means a status was supplied but could not be mapped.
               Do not map permanent DTCs to INACTIVE; omit permanent from ActiveTroubleCodes.
 

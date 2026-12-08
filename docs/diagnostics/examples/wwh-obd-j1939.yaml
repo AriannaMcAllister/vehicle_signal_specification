@@ -1,0 +1,19 @@
+# WWH-OBD / ISO 27145 Service 0x19 0x42 (J1939 DTC format 0x02).
+# Reports SPN/FMI with WWH severity/class rather than DM1 lamps.
+Vehicle.Diagnostics.ActiveTroubleCodes:
+  - ID: "0:1569:31"
+    ECU: "0"
+    CodeSystem: "SAE-J1939"
+    HasCode: true
+    Code: "1569:31"
+    HasDetails: true
+    DetailsSchema: "urn:covesa:vss:diagnostics:wwh-obd:v1"
+    HasDetailsSchemaDigest: true
+    DetailsSchemaDigest: "sha256:795905ac1fe72a20c302643152e57e08fcdd230e00a9f52bed2abf1058927e41"
+    Details: '{"dtcFormat":"SAE-J1939","spn":1569,"fmi":31,"severity":{"checkImmediately":false,"checkAtNextHalt":true,"maintenanceOnly":false},"class":{"class0":false,"class1":false,"class2":true,"class3":false,"class4":false},"warningIndicatorRequested":true}'
+    HasStatus: true
+    Status: "ACTIVE"
+    HasOccurrenceCount: false
+    OccurrenceCount: 0
+    HasLastObserved: true
+    LastObserved: "2026-11-20T10:12:45Z"

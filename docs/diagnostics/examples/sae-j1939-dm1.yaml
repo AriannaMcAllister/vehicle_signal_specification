@@ -1,0 +1,35 @@
+# Classic J1939 DM1 (PGN 65226): two active DTCs from SA 0 (Engine #1).
+# DM1 lamps are message-scoped on the wire and repeated per DTC record.
+Vehicle.Diagnostics.ActiveTroubleCodes:
+  - ID: "0:1569:31"
+    ECU: "0"
+    CodeSystem: "SAE-J1939"
+    HasCode: true
+    Code: "1569:31"
+    HasDetails: true
+    DetailsSchema: "urn:covesa:vss:diagnostics:sae-j1939:v1"
+    HasDetailsSchemaDigest: true
+    DetailsSchemaDigest: "sha256:28c7dccf6bcc89e17cba676c7dd50cfeabed7e34398617fdc98859a52d197dab"
+    Details: '{"spn":1569,"fmi":31,"sourceAddress":0,"conversionMethod":0,"lamps":{"malfunction":1,"redStop":0,"amberWarning":1,"protect":3}}'
+    HasStatus: true
+    Status: "ACTIVE"
+    HasOccurrenceCount: true
+    OccurrenceCount: 4
+    HasLastObserved: true
+    LastObserved: "2026-11-18T14:30:22Z"
+  - ID: "0:110:0"
+    ECU: "0"
+    CodeSystem: "SAE-J1939"
+    HasCode: true
+    Code: "110:0"
+    HasDetails: true
+    DetailsSchema: "urn:covesa:vss:diagnostics:sae-j1939:v1"
+    HasDetailsSchemaDigest: true
+    DetailsSchemaDigest: "sha256:28c7dccf6bcc89e17cba676c7dd50cfeabed7e34398617fdc98859a52d197dab"
+    Details: '{"spn":110,"fmi":0,"sourceAddress":0,"lamps":{"malfunction":1,"redStop":0,"amberWarning":1,"protect":3}}'
+    HasStatus: true
+    Status: "ACTIVE"
+    HasOccurrenceCount: true
+    OccurrenceCount: 1
+    HasLastObserved: true
+    LastObserved: "2026-11-18T14:30:22Z"

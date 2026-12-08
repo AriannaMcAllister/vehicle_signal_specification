@@ -1,0 +1,19 @@
+# WWH-OBD / SAE J1979-2 Service 0x19 0x42 (J2012 3-byte DTC format 0x04).
+# Code stays base short form ("P2380"); Failure Type Byte (0x49 = 73) lives in Details.
+Vehicle.Diagnostics.ActiveTroubleCodes:
+  - ID: "7E8:P2380:73"
+    ECU: "7E8"
+    CodeSystem: "SAE-J2012"
+    HasCode: true
+    Code: "P2380"
+    HasDetails: true
+    DetailsSchema: "urn:covesa:vss:diagnostics:wwh-obd:v1"
+    HasDetailsSchemaDigest: true
+    DetailsSchemaDigest: "sha256:795905ac1fe72a20c302643152e57e08fcdd230e00a9f52bed2abf1058927e41"
+    Details: '{"dtcFormat":"SAE-J2012","failureTypeByte":73,"severity":{"checkImmediately":true,"checkAtNextHalt":false,"maintenanceOnly":false},"class":{"class0":false,"class1":true,"class2":false,"class3":false,"class4":false},"warningIndicatorRequested":true}'
+    HasStatus: true
+    Status: "ACTIVE"
+    HasOccurrenceCount: false
+    OccurrenceCount: 0
+    HasLastObserved: true
+    LastObserved: "2026-11-20T07:05:12Z"
